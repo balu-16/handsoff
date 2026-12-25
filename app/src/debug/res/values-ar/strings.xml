@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">AirPilot Beta</string>
-    <string name="controls_name">تحكم AirPilot (تجريبي)</string>
+    <string name="app_name">HandsOff Beta</string>
+    <string name="controls_name">تحكم HandsOff (تجريبي)</string>
 </resources>

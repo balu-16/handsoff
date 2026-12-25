@@ -1,11 +1,11 @@
 <resources>
-    <string name="app_name">AirPilot</string>
-    <string name="controls_name">AirPilot Controls</string>
+    <string name="app_name">HandsOff</string>
+    <string name="controls_name">HandsOff Controls</string>
     <string name="settings_title">AI Provider &amp; Models</string>
     <string name="memory_title">Memory &amp; Learning</string>
-    <string name="widget_name">Start AirPilot</string>
-    <string name="accessibility_description">Lets AirPilot read non-sensitive UI controls and perform taps, swipes, and safe text entry during an active session. Password fields, permission dialogs, and package installers are always blocked.</string>
-    <string name="session_active">AirPilot is active</string>
+    <string name="widget_name">Start HandsOff</string>
+    <string name="accessibility_description">Lets HandsOff read non-sensitive UI controls and perform taps, swipes, and safe text entry during an active session. Password fields, permission dialogs, and package installers are always blocked.</string>
+    <string name="session_active">HandsOff is active</string>
     <string name="session_tap_stop">Tap to stop screen sharing and control</string>
     <string name="connecting">Connecting…</string>
     <string name="listening">Listening…</string>
@@ -14,8 +14,8 @@
     <string name="pill_timeout">Session ended after time limit</string>
 
     <!-- Onboarding -->
-    <string name="welcome_title">Meet AirPilot</string>
-    <string name="welcome_body">Voice and vision control for Android — open source, free-tier friendly, and private on your phone.</string>
+    <string name="welcome_title">Meet HandsOff</string>
+    <string name="welcome_body">Voice and vision control for Android — open source, free-tier friendly, and private on your phone. To control your phone by voice, HandsOff needs Accessibility turned on (you will be guided to Android Settings), plus microphone and notification permissions. You can turn Accessibility off at any time.</string>
     <string name="get_started">Get started</string>
     <string name="skip_for_now">Skip for now</string>
     <string name="continue_label">Continue</string>
@@ -26,7 +26,7 @@
     <string name="setup_provider_body">Sign in with OpenRouter or paste a free Gemini, Groq, or local Ollama setup. Models are picked automatically.</string>
 
     <string name="setup_access_title">Allow phone control</string>
-    <string name="setup_access_body">Turn on AirPilot Controls in Accessibility so it can tap and type for you. You can stop it at any moment.</string>
+    <string name="setup_access_body">Turn on HandsOff Controls in Accessibility so it can tap and type for you. You can stop it at any moment.</string>
     <string name="open_accessibility">Open Accessibility</string>
     <string name="open_app_info">Open App info</string>
     <string name="setup_restricted_title">Unlock restricted setting</string>
@@ -40,14 +40,14 @@
     <string name="mode_live">Gemini Live</string>
     <string name="add_widget">Add Widget to Home</string>
     <string name="home_credit">Apache 2.0 · Open source · BYO free keys</string>
-    <string name="home_enable_accessibility">Enable AirPilot Controls in Accessibility to start</string>
-    <string name="home_reconnecting_accessibility">Reconnecting AirPilot Controls…</string>
+    <string name="home_enable_accessibility">Enable HandsOff Controls in Accessibility to start</string>
+    <string name="home_reconnecting_accessibility">Reconnecting HandsOff Controls…</string>
     <string name="home_accessibility_killed">System paused Controls — tap Start to reconnect</string>
     <string name="home_connect_gemini_key">Connect a Google AI Studio key to start live voice</string>
-    <string name="ax_killed_title">Reconnect AirPilot Controls</string>
-    <string name="ax_killed_body">%1$s is still ON in Settings, but your phone stopped the service when AirPilot was cleared from Recents.\n\n1. Open Accessibility → turn %1$s OFF, then back ON.\n2. To prevent this: set Battery to No restrictions (and Autostart ON on Xiaomi).</string>
+    <string name="ax_killed_title">Reconnect HandsOff Controls</string>
+    <string name="ax_killed_body">%1$s is still ON in Settings, but your phone stopped the service when HandsOff was cleared from Recents.\n\n1. Open Accessibility → turn %1$s OFF, then back ON.\n2. To prevent this: set Battery to No restrictions (and Autostart ON on Xiaomi).</string>
     <string name="open_battery_settings">Battery / Autostart</string>
-    <string name="task_hint">Ask AirPilot to do something…</string>
+    <string name="task_hint">Ask HandsOff to do something…</string>
     <string name="speak_task">Speak task</string>
     <string name="run_task">Run task</string>
 
@@ -67,7 +67,7 @@
     <string name="guide_installed_apps">Installed apps</string>
     <string name="guide_off">Off</string>
     <string name="guide_step_info">If toggle is blocked</string>
-    <string name="guide_step_access">Then enable AirPilot</string>
+    <string name="guide_step_access">Then enable HandsOff</string>
 
     <!-- Answer Card & Assistant opt-in -->
     <string name="answer_card_copy">Copy</string>
@@ -81,33 +81,19 @@
     <string name="speed_benchmark_btn">Pick fastest model</string>
 
     <!-- Mandatory in-app update -->
-    <string name="update_required_badge">Update required</string>
-    <string name="update_title">New AirPilot version available</string>
-    <string name="update_body">Please update to continue using AirPilot. The APK is downloaded from official GitHub Releases and verified via SHA-256 on your device.</string>
-    <string name="update_whats_new">What\'s new</string>
-    <string name="update_download_now">Update now</string>
-    <string name="update_retry">Retry download</string>
-    <string name="update_downloading">Downloading… %1$d%%</string>
-    <string name="update_verifying">Verifying SHA-256 signature…</string>
-    <string name="update_ready_install">Verified — opening installer…</string>
-    <string name="update_allow_unknown_sources">Enable “Install unknown apps” for AirPilot, then return here to finish installing.</string>
-    <string name="update_open_github">Open on GitHub ↗</string>
-    <string name="update_check_again">Check again</string>
-    <string name="update_checking">Checking for updates…</string>
-    <string name="update_failed_prefix">Update failed: %1$s</string>
 
     <!-- HyperOS / MIUI Keep-Alive checklist -->
     <string name="keep_alive_title">Keep Controls alive</string>
-    <string name="keep_alive_subtitle">Prevent Clear All (X) and battery saver from stopping AirPilot Controls.</string>
-    <string name="keep_alive_killed_subtitle">Your phone killed AirPilot Controls (e.g. via Clear All / OneKeyClean). Reconnect below, then apply the protection steps so it does not happen again.</string>
-    <string name="keep_alive_reconnect_title">1. Reconnect AirPilot Controls</string>
+    <string name="keep_alive_subtitle">Prevent Clear All (X) and battery saver from stopping HandsOff Controls.</string>
+    <string name="keep_alive_killed_subtitle">Your phone killed HandsOff Controls (e.g. via Clear All / OneKeyClean). Reconnect below, then apply the protection steps so it does not happen again.</string>
+    <string name="keep_alive_reconnect_title">1. Reconnect HandsOff Controls</string>
     <string name="keep_alive_reconnect_sub">Open Accessibility → turn %1$s OFF, then back ON to clear the malfunctioning state.</string>
     <string name="keep_alive_battery_title">Battery: No restrictions</string>
-    <string name="keep_alive_battery_sub">1-tap allow AirPilot to run in the background without sleep restrictions.</string>
+    <string name="keep_alive_battery_sub">1-tap allow HandsOff to run in the background without sleep restrictions.</string>
     <string name="keep_alive_autostart_title">Background Autostart</string>
-    <string name="keep_alive_autostart_sub">Keep AirPilot enabled in Xiaomi / HyperOS Background autostart.</string>
-    <string name="keep_alive_lock_title">Lock AirPilot in Recents (🔒)</string>
-    <string name="keep_alive_lock_sub">Open Recents → hold AirPilot → tap Lock 🔒 once so Clear All (X) skips it (Android cannot detect this padlock automatically).</string>
+    <string name="keep_alive_autostart_sub">Keep HandsOff enabled in Xiaomi / HyperOS Background autostart.</string>
+    <string name="keep_alive_lock_title">Lock HandsOff in Recents (🔒)</string>
+    <string name="keep_alive_lock_sub">Open Recents → hold HandsOff → tap Lock 🔒 once so Clear All (X) skips it (Android cannot detect this padlock automatically).</string>
     <string name="keep_alive_unused_title">Keep permissions active (Unused app)</string>
     <string name="keep_alive_unused_sub">Turn OFF “Pause app activity if unused” in App info so Android never pauses permissions.</string>
     <string name="keep_alive_unused_ok_sub">“Pause app activity if unused” is OFF — permissions stay active.</string>
@@ -120,26 +106,23 @@
 
     <!-- Always-Ready Keep-Alive & Shizuku Self-Heal -->
     <string name="keep_alive_channel_name">Always-Ready Standby</string>
-    <string name="keep_alive_notif_title">AirPilot standby</string>
-    <string name="keep_alive_notif_body">Keeps AirPilot Controls alive across task cleaners</string>
+    <string name="keep_alive_notif_title">HandsOff standby</string>
+    <string name="keep_alive_notif_body">Keeps HandsOff Controls alive across task cleaners</string>
     <string name="keep_alive_pause_action">Pause</string>
     <string name="setting_always_ready_keep_alive">Always-Ready Standby (silent foreground keep-alive)</string>
     <string name="setting_shizuku_self_heal">Shizuku auto-reconnect (optional, restores Controls in 0.1s)</string>
     <string name="keep_alive_standby_title">Always-Ready Standby</string>
-    <string name="keep_alive_standby_sub">Silent background guard that shields AirPilot from Recents Clear All (X) while on Home and keeps Controls alive.</string>
+    <string name="keep_alive_standby_sub">Silent background guard that shields HandsOff from Recents Clear All (X) while on Home and keeps Controls alive.</string>
     <string name="keep_alive_secure_heal_title">Instant Auto-Heal (ADB once)</string>
     <string name="keep_alive_secure_heal_sub">Restores Controls in 0.1s after Force Stop or reboot without Shizuku. Tap to copy ADB command.</string>
-    <string name="keep_alive_secure_heal_active_sub">Granted — AirPilot automatically reconnects Controls in ~0.1s.</string>
+    <string name="keep_alive_secure_heal_active_sub">Granted — HandsOff automatically reconnects Controls in ~0.1s.</string>
     <string name="badge_optional_adb">Optional</string>
     <string name="keep_alive_shizuku_title">Shizuku 1-tap auto-reconnect</string>
-    <string name="keep_alive_shizuku_sub">Automatically rebinds AirPilot Controls in ~0.1s without opening Accessibility Settings.</string>
+    <string name="keep_alive_shizuku_sub">Automatically rebinds HandsOff Controls in ~0.1s without opening Accessibility Settings.</string>
     <string name="home_shizuku_healing">Reconnecting Controls via Shizuku…</string>
-    <string name="home_auto_healing">Reconnecting AirPilot Controls…</string>
+    <string name="home_auto_healing">Reconnecting HandsOff Controls…</string>
 
     <!-- Manual update menu -->
-    <string name="menu_check_updates">Check for updates</string>
-    <string name="menu_check_updates_sub">Installed: v%1$s · checks GitHub Releases</string>
-    <string name="update_up_to_date">AirPilot v%1$s is up to date</string>
 
     <!-- Offline Custom Wake Word & Speaker Voiceprint -->
     <string name="menu_wake_word">Wake Word &amp; Voice Match</string>
@@ -153,8 +136,8 @@
     <string name="wake_downloading_file">Downloading %2$s… %1$d%%</string>
     <string name="wake_pack_ready_toast">Offline Wake Word pack verified &amp; ready</string>
     <string name="wake_phrase_title">Custom Wake Name</string>
-    <string name="wake_phrase_sub">Pick a preset or type any Arabic or English phrase to wake AirPilot.</string>
-    <string name="wake_phrase_hint">e.g. Hey Pilot, يا بايلوت, يا صاحبي…</string>
+    <string name="wake_phrase_sub">Pick a preset or type any Arabic or English phrase to wake HandsOff.</string>
+    <string name="wake_phrase_hint">e.g. Hey HandsOff, يا هاندز أوف, يا صاحبي…</string>
     <string name="wake_enroll_title">Your Voiceprint (3 samples)</string>
     <string name="wake_enroll_idle">Tap below and say your wake phrase clearly 3 times.</string>
     <string name="wake_record_btn">Record sample %1$d / %2$d</string>
@@ -177,7 +160,7 @@
     <string name="wake_voice_match_title">Voice Match Lock</string>
     <string name="wake_voice_match_sub">Only respond to your enrolled voiceprint (blocks others).</string>
     <string name="wake_chime_title">Wake chime sound</string>
-    <string name="wake_chime_sub">Play a subtle ascending tone when AirPilot wakes up.</string>
+    <string name="wake_chime_sub">Play a subtle ascending tone when HandsOff wakes up.</string>
     <string name="wake_sensitivity_title">Detection sensitivity</string>
     <string name="wake_sensitivity_sub">Tune how strictly phrase timing and voiceprint are matched.</string>
     <string name="wake_sens_strict">Strict</string>
@@ -195,12 +178,12 @@
     <string name="wake_processing_sample">Processing voiceprint…</string>
     <string name="wake_negative_btn">Train to ignore normal speech (%1$d saved)</string>
     <string name="wake_negative_prompt">Say a normal everyday sentence (not your wake phrase)…</string>
-    <string name="wake_negative_saved">Saved! AirPilot will now ignore similar speech (%1$d total).</string>
+    <string name="wake_negative_saved">Saved! HandsOff will now ignore similar speech (%1$d total).</string>
     <string name="wake_channel_name">Offline Wake Word</string>
     <string name="wake_notif_title">Listening for “%1$s”</string>
     <string name="wake_notif_body">100% offline · Voice Match active</string>
     <string name="wake_pause_action">Pause</string>
-    <string name="wake_boot_title">Resume AirPilot Wake Word</string>
+    <string name="wake_boot_title">Resume HandsOff Wake Word</string>
     <string name="wake_boot_body">Tap once to re-enable hands-free listening after restart.</string>
 
     <string name="menu_scheduled_tasks">Scheduled Tasks</string>
@@ -221,7 +204,7 @@
     <string name="sched_recipe_night_title">🌙 Night Rest Reminder</string>
     <string name="sched_recipe_night_badge">Daily 23:00 · Notify</string>
     <string name="sched_your_tasks_title">Your Automations</string>
-    <string name="sched_empty">No scheduled tasks yet.\nTap a Quick Recipe above or ask AirPilot by voice!</string>
+    <string name="sched_empty">No scheduled tasks yet.\nTap a Quick Recipe above or ask HandsOff by voice!</string>
     <string name="sched_field_title">Task title (e.g. Hourly Check)</string>
     <string name="sched_field_prompt">Instruction to run (e.g. Search today weather)</string>
     <string name="sched_type_daily">Daily</string>
@@ -244,13 +227,13 @@
     <string name="sched_required_fields">Enter both a title and an instruction.</string>
     <string name="sched_created_toast">Scheduled “%1$s”</string>
     <string name="sched_started_toast">Running “%1$s”</string>
-    <string name="sched_busy_toast">Another AirPilot session is currently active.</string>
+    <string name="sched_busy_toast">Another HandsOff session is currently active.</string>
     <string name="sched_delete_btn">Delete</string>
     <string name="sched_channel_name">Scheduled Tasks</string>
     <string name="sched_notif_queued_title">Ready on unlock: %1$s</string>
     <string name="sched_notif_queued_body">Will run automatically when you unlock your phone, or tap Run Now.</string>
     <string name="sched_notif_needs_controls_title">Could not run: %1$s</string>
-    <string name="sched_notif_needs_controls_body">Enable AirPilot Controls in Accessibility to run scheduled tasks.</string>
+    <string name="sched_notif_needs_controls_body">Enable HandsOff Controls in Accessibility to run scheduled tasks.</string>
     <string name="sched_notif_tap_run">Tap Run Now to start this scheduled task.</string>
     <string name="sched_action_run_now">Run Now</string>
     <string name="sched_action_snooze">Snooze 15m</string>
@@ -264,7 +247,7 @@
     <string name="routines_subtitle">Run multi-step automations locally in &lt;0.5s with zero AI tokens and zero internet required.</string>
     <string name="routines_starters_title">1-Tap Starter Routines</string>
     <string name="routines_list_title">Your Routines</string>
-    <string name="routines_empty">No saved routines yet.\nTap a starter above or ask AirPilot to save one!</string>
+    <string name="routines_empty">No saved routines yet.\nTap a starter above or ask HandsOff to save one!</string>
     <string name="routines_steps_badge">%1$d steps · 0 tokens</string>
     <string name="routines_zero_token_badge">0 tokens</string>
     <string name="routines_run_btn">Run</string>
@@ -286,12 +269,12 @@
     <string name="routines_pick_step">Choose step action</string>
     <string name="routines_required">Enter a routine name and at least step 1.</string>
 
-    <string name="menu_copilot">Screen AirPilot</string>
+    <string name="menu_copilot">Screen HandsOff</string>
     <string name="menu_copilot_sub">Silent Spotlight bar · summarize, translate, extract, reply</string>
-    <string name="setting_assist_spotlight">Assistant gesture opens silent Screen AirPilot</string>
-    <string name="copilot_tile_label">Screen AirPilot</string>
+    <string name="setting_assist_spotlight">Assistant gesture opens silent Screen HandsOff</string>
+    <string name="copilot_tile_label">Screen HandsOff</string>
     <string name="copilot_tile_subtitle">Screen bar</string>
-    <string name="copilot_title">Screen AirPilot</string>
+    <string name="copilot_title">Screen HandsOff</string>
     <string name="copilot_speak_cd">Read aloud</string>
     <string name="copilot_stop_speak_cd">Stop reading</string>
     <string name="copilot_copy_all">Copy all</string>
@@ -317,29 +300,29 @@
     <string name="copilot_follow_up_btn">Follow up</string>
     <string name="copilot_inserted_toast">Reply inserted</string>
     <string name="copilot_insert_failed">Tap the reply text box first, then try again</string>
-    <string name="copilot_insert_no_controls">Enable AirPilot Controls to insert text</string>
-    <string name="copilot_protected_app">Protected app — Screen AirPilot is paused here for your safety.</string>
+    <string name="copilot_insert_no_controls">Enable HandsOff Controls to insert text</string>
+    <string name="copilot_protected_app">Protected app — Screen HandsOff is paused here for your safety.</string>
     <string name="copilot_no_controls">Controls are off — enable Accessibility to read this screen.</string>
     <string name="copilot_enable_btn">Enable</string>
     <string name="copilot_no_key">Connect an AI provider key to analyze this screen.</string>
     <string name="copilot_setup_btn">Setup</string>
 
     <string name="recorder_card_title">● Record by Hand (Show Me Once)</string>
-    <string name="recorder_card_sub">Do the steps once — AirPilot replays them offline (0 tokens) with AI Self-Healing.</string>
+    <string name="recorder_card_sub">Do the steps once — HandsOff replays them offline (0 tokens) with AI Self-Healing.</string>
     <string name="recorder_card_badge">NEW</string>
     <string name="recorder_pill_rec">Rec</string>
     <string name="recorder_pill_ready">Do your steps…</string>
     <string name="recorder_pill_done">■ Done</string>
     <string name="recorder_undo_cd">Undo last step</string>
-    <string name="recorder_needs_controls">Enable AirPilot Controls in Accessibility to record steps.</string>
+    <string name="recorder_needs_controls">Enable HandsOff Controls in Accessibility to record steps.</string>
     <string name="recorder_started_toast">Recording started — tap Done when finished</string>
     <string name="recorder_empty_toast">No steps were recorded.</string>
     <string name="recorder_review_title">Save recorded routine (%1$d steps)</string>
     <string name="recorder_review_sub">Review steps below (tap × to remove any extra step). AI Self-Healing stays ON automatically.</string>
 
-    <string name="copilot_sent_to_live">Sent to AirPilot Live</string>
+    <string name="copilot_sent_to_live">Sent to HandsOff Live</string>
     <string name="routines_ai_title">✨ Build Routine with AI</string>
-    <string name="routines_ai_sub">Describe what you want in plain words — AirPilot writes the step-by-step plan so you can test it live before saving.</string>
+    <string name="routines_ai_sub">Describe what you want in plain words — HandsOff writes the step-by-step plan so you can test it live before saving.</string>
     <string name="routines_ai_hint">e.g. Open WhatsApp, tap Search, and type Ahmed…</string>
     <string name="routines_ai_generate">✨ Generate Plan</string>
     <string name="routines_ai_generating">Building executable plan…</string>
@@ -360,7 +343,7 @@
     <string name="provider_local_sub">Gemma / GGUF running 100% offline on your phone</string>
     <string name="provider_local_soon_toast">Local On-Device Models (Gemma / GGUF) are coming soon in v2.0!</string>
 
-    <string name="notif_listener_label">AirPilot Notification Copilot</string>
+    <string name="notif_listener_label">HandsOff Notification Copilot</string>
     <string name="sched_tab_time">By Time</string>
     <string name="sched_tab_events">By Event</string>
     <string name="trig_notif_banner_title">Notification access disabled</string>
@@ -405,11 +388,22 @@
     <string name="home_zero_key_connect">Free Gemini Key (20s)</string>
     <string name="routines_import_btn">Import</string>
     <string name="routines_share_btn">Share</string>
-    <string name="routines_import_title">Import .airpilot Recipe</string>
-    <string name="routines_import_hint">Paste an airpilot://routine link or JSON recipe…</string>
+    <string name="routines_import_title">Import .handsoff Recipe</string>
+    <string name="routines_import_hint">Paste a handsoff://routine link or JSON recipe…</string>
     <string name="routines_import_preview_note">Review every step carefully before saving this shared routine.</string>
-    <string name="routines_import_invalid">Could not parse recipe. Paste a valid airpilot://routine link or JSON.</string>
+    <string name="routines_import_invalid">Could not parse recipe. Paste a valid handsoff://routine link or JSON.</string>
     <string name="routines_imported_toast">Imported “%1$s”</string>
     <string name="copilot_offline_ran">Ran offline (0 tokens)</string>
     <string name="copilot_no_key_offline_hint">No API key yet — instant commands &amp; saved routines still work offline. Add a free Gemini key for AI screen actions.</string>
+    <!-- HandsOff additions -->
+    <string name="menu_about">About HandsOff</string>
+    <string name="about_title">About HandsOff</string>
+    <string name="about_body">HandsOff is your own personal build, based on AirPilot (Apache License 2.0).\n\nBased on AirPilot: https://github.com/0PeterAdel/airpilot\nCopyright 2026 Peter Adel / AirPilot Contributors.\n\nHandsOff contains no forced updater and no account of its own: any AI provider key you enter stays encrypted on this phone and is sent only to the provider you choose.</string>
+    <string name="about_open_upstream">Open AirPilot repository</string>
+    <string name="onboarding_perms_body">HandsOff also needs two normal permissions: Microphone (so you can speak tasks and use the wake phrase) and Notifications (so sessions and scheduled tasks can show status). Nothing is recorded or sent until you start a session or enable the wake phrase.</string>
+    <string name="onboarding_perms_btn">Allow microphone &amp; notifications</string>
+    <string name="turn_off_accessibility_btn">Turn off HandsOff Controls</string>
+    <string name="turn_off_accessibility_hint">Already turned on? Use this button, then switch %1$s OFF in Accessibility. HandsOff stops working as soon as it is off — you can turn it back on here any time.</string>
+    <string name="setup_step1_app_info">1. Open App info</string>
+    <string name="setup_step2_accessibility">2. Open Accessibility</string>
 </resources>

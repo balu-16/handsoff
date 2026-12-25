@@ -1,9 +1,0 @@
-<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
-    android:initialLayout="@layout/airpilot_widget"
-    android:minWidth="40dp"
-    android:minHeight="40dp"
-    android:resizeMode="none"
-    android:targetCellWidth="1"
-    android:targetCellHeight="1"
-    android:updatePeriodMillis="0"
-    android:widgetCategory="home_screen" />

@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "AirPilot"
+rootProject.name = "HandsOff"
 include(":app")

@@ -1,4 +1,5 @@
 <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- HandsOff: user-supplied logo (blue bubble + white cursor), densities in mipmap-*/ic_launcher_foreground.png. -->
     <background android:drawable="@color/bg_primary" />
-    <foreground android:drawable="@drawable/ic_cursor" />
+    <foreground android:drawable="@mipmap/ic_launcher_foreground" />
 </adaptive-icon>

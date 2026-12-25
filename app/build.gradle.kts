@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "io.airpilot.android"
+    namespace = "com.balarakesh.handsoff"
     compileSdk = 37
 
     dependenciesInfo {
@@ -11,11 +11,11 @@ android {
     }
 
     defaultConfig {
-        applicationId = "io.airpilot.android"
+        applicationId = "com.balarakesh.handsoff"
         minSdk = 30
         targetSdk = 36
-        versionCode = 12
-        versionName = "1.5.0"
+        versionCode = 1
+        versionName = "1.0.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         ndk {
             abiFilters += listOf("arm64-v8a", "armeabi-v7a")
@@ -40,13 +40,13 @@ android {
         }
     }
 
-    val releaseStore = providers.environmentVariable("AIRPILOT_KEYSTORE").orNull
+    val releaseStore = providers.environmentVariable("HANDSOFF_KEYSTORE").orNull
     if (releaseStore != null) {
         signingConfigs.create("release") {
             storeFile = file(releaseStore)
-            storePassword = providers.environmentVariable("AIRPILOT_KEYSTORE_PASSWORD").get()
-            keyAlias = providers.environmentVariable("AIRPILOT_KEY_ALIAS").get()
-            keyPassword = providers.environmentVariable("AIRPILOT_KEY_PASSWORD").get()
+            storePassword = providers.environmentVariable("HANDSOFF_KEYSTORE_PASSWORD").get()
+            keyAlias = providers.environmentVariable("HANDSOFF_KEY_ALIAS").get()
+            keyPassword = providers.environmentVariable("HANDSOFF_KEY_PASSWORD").get()
         }
     }
 

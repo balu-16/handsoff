@@ -1,11 +1,11 @@
 <resources>
-    <string name="app_name">AirPilot</string>
-    <string name="controls_name">تحكم AirPilot</string>
+    <string name="app_name">HandsOff</string>
+    <string name="controls_name">تحكم HandsOff</string>
     <string name="settings_title">مزوّد الذكاء الاصطناعي والموديلات</string>
     <string name="memory_title">الذاكرة والتعلّم</string>
-    <string name="widget_name">تشغيل AirPilot</string>
-    <string name="accessibility_description">يسمح لـ AirPilot بقراءة العناصر غير الحساسة وتنفيذ النقر والسحب والكتابة الآمنة أثناء الجلسة النشطة فقط. حقول كلمات المرور وصناديق الأذونات ومثبّتات التطبيقات محظورة دائماً.</string>
-    <string name="session_active">AirPilot يعمل الآن</string>
+    <string name="widget_name">تشغيل HandsOff</string>
+    <string name="accessibility_description">يسمح لـ HandsOff بقراءة العناصر غير الحساسة وتنفيذ النقر والسحب والكتابة الآمنة أثناء الجلسة النشطة فقط. حقول كلمات المرور وصناديق الأذونات ومثبّتات التطبيقات محظورة دائماً.</string>
+    <string name="session_active">HandsOff يعمل الآن</string>
     <string name="session_tap_stop">اضغط لإيقاف مشاركة الشاشة والتحكم</string>
     <string name="connecting">جارٍ الاتصال…</string>
     <string name="listening">أستمع إليك…</string>
@@ -14,7 +14,7 @@
     <string name="pill_timeout">انتهت الجلسة بعد المدة المحددة</string>
 
     <!-- Onboarding -->
-    <string name="welcome_title">أهلاً بك في AirPilot</string>
+    <string name="welcome_title">أهلاً بك في HandsOff</string>
     <string name="welcome_body">مساعد صوتي وبصري للتحكم في أندرويد — مفتوح المصدر، مجاني المرونة، وخصوصيتك على جهازك.</string>
     <string name="get_started">ابدأ الآن</string>
     <string name="skip_for_now">تخطّي الآن</string>
@@ -26,7 +26,7 @@
     <string name="setup_provider_body">سجّل الدخول عبر OpenRouter أو الصق مفتاح Gemini / Groq المجاني أو Ollama المحلي، وسيتم اختيار أفضل وأسرع الموديلات تلقائياً.</string>
 
     <string name="setup_access_title">اسمح بالتحكم في الهاتف</string>
-    <string name="setup_access_body">فعّل «تحكم AirPilot» في إمكانية الوصول ليتمكن من النقر والكتابة نيابة عنك. يمكنك إيقافه في أي لحظة.</string>
+    <string name="setup_access_body">فعّل «تحكم HandsOff» في إمكانية الوصول ليتمكن من النقر والكتابة نيابة عنك. يمكنك إيقافه في أي لحظة.</string>
     <string name="open_accessibility">فتح إمكانية الوصول</string>
     <string name="open_app_info">فتح معلومات التطبيق</string>
     <string name="setup_restricted_title">تفعيل الإعداد المقيّد</string>
@@ -40,14 +40,14 @@
     <string name="mode_live">Gemini Live</string>
     <string name="add_widget">أضف الأداة للشاشة الرئيسية</string>
     <string name="home_credit">Apache 2.0 · مفتوح المصدر · بمفاتيحك المجانية</string>
-    <string name="home_enable_accessibility">فعّل «تحكم AirPilot» في إمكانية الوصول للبدء</string>
-    <string name="home_reconnecting_accessibility">جارٍ إعادة الاتصال بتحكم AirPilot…</string>
+    <string name="home_enable_accessibility">فعّل «تحكم HandsOff» في إمكانية الوصول للبدء</string>
+    <string name="home_reconnecting_accessibility">جارٍ إعادة الاتصال بتحكم HandsOff…</string>
     <string name="home_accessibility_killed">أوقف النظام الخدمة — اضغط ابدأ لإعادة تنشيطها</string>
     <string name="home_connect_gemini_key">اربط مفتاح Google AI Studio لبدء المحادثة الصوتية</string>
-    <string name="ax_killed_title">إعادة تنشيط تحكم AirPilot</string>
+    <string name="ax_killed_title">إعادة تنشيط تحكم HandsOff</string>
     <string name="ax_killed_body">«%1$s» ما زال مفعّلاً في الإعدادات، لكن النظام أوقف الخدمة عند إغلاق التطبيق من القائمة.\n\n١. افتح إمكانية الوصول ← أوقف «%1$s» ثم فعّله مجدداً.\n٢. لمنع تكرارها: اضبط البطارية ← بلا قيود (وفعّل التشغيل التلقائي على Xiaomi).</string>
     <string name="open_battery_settings">البطارية / التشغيل التلقائي</string>
-    <string name="task_hint">اكتب طلبك لـ AirPilot…</string>
+    <string name="task_hint">اكتب طلبك لـ HandsOff…</string>
     <string name="speak_task">تحدّث بالمهمة</string>
     <string name="run_task">نفّذ المهمة</string>
 
@@ -67,7 +67,7 @@
     <string name="guide_installed_apps">التطبيقات المثبّتة</string>
     <string name="guide_off">إيقاف</string>
     <string name="guide_step_info">إذا كان الخيار مقفلاً</string>
-    <string name="guide_step_access">ثم فعّل AirPilot</string>
+    <string name="guide_step_access">ثم فعّل HandsOff</string>
 
     <!-- Answer Card & Assistant opt-in -->
     <string name="answer_card_copy">نسخ</string>
@@ -81,33 +81,19 @@
     <string name="speed_benchmark_btn">اختيار أسرع موديل</string>
 
     <!-- Mandatory in-app update -->
-    <string name="update_required_badge">تحديث مطلوب</string>
-    <string name="update_title">يتوفر إصدار جديد من AirPilot</string>
-    <string name="update_body">يرجى التحديث للمتابعة في استخدام AirPilot. يتم تحميل الملف مباشرة من GitHub Releases والتحقق من بصمة SHA-256 على جهازك.</string>
-    <string name="update_whats_new">ما الجديد</string>
-    <string name="update_download_now">تحديث الآن</string>
-    <string name="update_retry">إعادة المحاولة</string>
-    <string name="update_downloading">جارٍ التحميل… %1$d%%</string>
-    <string name="update_verifying">جارٍ التحقق من بصمة SHA-256…</string>
-    <string name="update_ready_install">تم التحقق — جارٍ فتح المثبّت…</string>
-    <string name="update_allow_unknown_sources">فعّل «تثبيت التطبيقات غير المعروفة» لـ AirPilot ثم عد إلى هنا لإكمال التثبيت.</string>
-    <string name="update_open_github">فتح على GitHub ↗</string>
-    <string name="update_check_again">فحص مجدداً</string>
-    <string name="update_checking">جارٍ التحقق من التحديثات…</string>
-    <string name="update_failed_prefix">فشل التحديث: %1$s</string>
 
     <!-- HyperOS / MIUI Keep-Alive checklist -->
-    <string name="keep_alive_title">حماية خدمة AirPilot من الإيقاف</string>
-    <string name="keep_alive_subtitle">امنع زر التنظيف (X) وموفّر البطارية من إيقاف تحكم AirPilot.</string>
-    <string name="keep_alive_killed_subtitle">أوقف نظام الهاتف تحكم AirPilot (مثلاً عند ضغط زر التنظيف X). أعد تفعيله أدناه ثم طبّق خطوات الحماية لمنع تكرار المشكلة.</string>
-    <string name="keep_alive_reconnect_title">١. إعادة تنشيط تحكم AirPilot</string>
+    <string name="keep_alive_title">حماية خدمة HandsOff من الإيقاف</string>
+    <string name="keep_alive_subtitle">امنع زر التنظيف (X) وموفّر البطارية من إيقاف تحكم HandsOff.</string>
+    <string name="keep_alive_killed_subtitle">أوقف نظام الهاتف تحكم HandsOff (مثلاً عند ضغط زر التنظيف X). أعد تفعيله أدناه ثم طبّق خطوات الحماية لمنع تكرار المشكلة.</string>
+    <string name="keep_alive_reconnect_title">١. إعادة تنشيط تحكم HandsOff</string>
     <string name="keep_alive_reconnect_sub">افتح إمكانية الوصول ← أوقف «%1$s» ثم فعّله مجدداً لإزالة رسالة العطل.</string>
     <string name="keep_alive_battery_title">البطارية: بلا قيود</string>
-    <string name="keep_alive_battery_sub">بضغطة واحدة اسمح لـ AirPilot بالعمل في الخلفية بدون قيود البطارية.</string>
+    <string name="keep_alive_battery_sub">بضغطة واحدة اسمح لـ HandsOff بالعمل في الخلفية بدون قيود البطارية.</string>
     <string name="keep_alive_autostart_title">التشغيل التلقائي في الخلفية</string>
-    <string name="keep_alive_autostart_sub">تأكد من تفعيل AirPilot في التشغيل التلقائي لـ Xiaomi / HyperOS.</string>
-    <string name="keep_alive_lock_title">قفل AirPilot في التطبيقات الأخيرة (🔒)</string>
-    <string name="keep_alive_lock_sub">افتح التطبيقات الأخيرة ← اضغط مطولاً على AirPilot ← اضغط القفل 🔒 مرة واحدة ليتجاهله زر المسح X (لا يتيح أندرويد قراءة حالة القفل تلقائياً).</string>
+    <string name="keep_alive_autostart_sub">تأكد من تفعيل HandsOff في التشغيل التلقائي لـ Xiaomi / HyperOS.</string>
+    <string name="keep_alive_lock_title">قفل HandsOff في التطبيقات الأخيرة (🔒)</string>
+    <string name="keep_alive_lock_sub">افتح التطبيقات الأخيرة ← اضغط مطولاً على HandsOff ← اضغط القفل 🔒 مرة واحدة ليتجاهله زر المسح X (لا يتيح أندرويد قراءة حالة القفل تلقائياً).</string>
     <string name="keep_alive_unused_title">إبقاء الصلاحيات نشطة (التطبيق غير المستخدم)</string>
     <string name="keep_alive_unused_sub">أوقف «إيقاف نشاط التطبيق مؤقتاً إذا لم يُستخدم» من معلومات التطبيق.</string>
     <string name="keep_alive_unused_ok_sub">تم إيقاف «إيقاف نشاط التطبيق مؤقتاً» — الصلاحيات نشطة دائماً.</string>
@@ -120,26 +106,23 @@
 
     <!-- Always-Ready Keep-Alive & Shizuku Self-Heal -->
     <string name="keep_alive_channel_name">وضع الاستعداد الدائم</string>
-    <string name="keep_alive_notif_title">AirPilot في وضع الاستعداد</string>
-    <string name="keep_alive_notif_body">يبقي تحكم AirPilot نشطاً ويمنع إيقافه من النظام</string>
+    <string name="keep_alive_notif_title">HandsOff في وضع الاستعداد</string>
+    <string name="keep_alive_notif_body">يبقي تحكم HandsOff نشطاً ويمنع إيقافه من النظام</string>
     <string name="keep_alive_pause_action">إيقاف مؤقت</string>
     <string name="setting_always_ready_keep_alive">وضع الاستعداد الدائم (حماية صامتة في الخلفية)</string>
     <string name="setting_shizuku_self_heal">إعادة الربط التلقائي عبر Shizuku (اختياري، 0.1 ثانية)</string>
     <string name="keep_alive_standby_title">وضع الاستعداد الدائم</string>
-    <string name="keep_alive_standby_sub">خدمة صامتة تحمي AirPilot من زر المسح (X) في التطبيقات الأخيرة وتبقي التحكم نشطاً دائماً.</string>
+    <string name="keep_alive_standby_sub">خدمة صامتة تحمي HandsOff من زر المسح (X) في التطبيقات الأخيرة وتبقي التحكم نشطاً دائماً.</string>
     <string name="keep_alive_secure_heal_title">إصلاح تلقائي فوري (أمر ADB مرة واحدة)</string>
     <string name="keep_alive_secure_heal_sub">يعيد ربط التحكم خلال 0.1 ثانية حتى بعد الإيقاف القسري أو إعادة التشغيل بدون Shizuku. اضغط لنسخ أمر ADB.</string>
-    <string name="keep_alive_secure_heal_active_sub">مفعّل — يعيد AirPilot ربط التحكم تلقائياً خلال 0.1 ثانية.</string>
+    <string name="keep_alive_secure_heal_active_sub">مفعّل — يعيد HandsOff ربط التحكم تلقائياً خلال 0.1 ثانية.</string>
     <string name="badge_optional_adb">اختياري</string>
     <string name="keep_alive_shizuku_title">إعادة ربط تلقائي عبر Shizuku</string>
-    <string name="keep_alive_shizuku_sub">يعيد تنشيط تحكم AirPilot تلقائياً خلال ~0.1 ثانية دون فتح إعدادات إمكانية الوصول.</string>
+    <string name="keep_alive_shizuku_sub">يعيد تنشيط تحكم HandsOff تلقائياً خلال ~0.1 ثانية دون فتح إعدادات إمكانية الوصول.</string>
     <string name="home_shizuku_healing">جارٍ إعادة ربط التحكم عبر Shizuku…</string>
-    <string name="home_auto_healing">جارٍ إعادة ربط تحكم AirPilot…</string>
+    <string name="home_auto_healing">جارٍ إعادة ربط تحكم HandsOff…</string>
 
     <!-- Manual update menu -->
-    <string name="menu_check_updates">فحص التحديثات</string>
-    <string name="menu_check_updates_sub">المثبّت: v%1$s · يفحص GitHub Releases</string>
-    <string name="update_up_to_date">AirPilot v%1$s هو أحدث إصدار</string>
 
     <!-- Offline Custom Wake Word & Speaker Voiceprint -->
     <string name="menu_wake_word">كلمة الاستيقاظ وبصمة الصوت</string>
@@ -153,8 +136,8 @@
     <string name="wake_downloading_file">جارٍ تحميل %2$s… %1$d%%</string>
     <string name="wake_pack_ready_toast">تم التحقق من حزمة الاستيقاظ الصوتي وهي جاهزة</string>
     <string name="wake_phrase_title">اسم الاستيقاظ المخصّص</string>
-    <string name="wake_phrase_sub">اختر اسماً جاهزاً أو اكتب أي عبارة بالعربي أو الإنجليزي لإيقاظ AirPilot.</string>
-    <string name="wake_phrase_hint">مثال: يا بايلوت، Hey Pilot، يا صاحبي…</string>
+    <string name="wake_phrase_sub">اختر اسماً جاهزاً أو اكتب أي عبارة بالعربي أو الإنجليزي لإيقاظ HandsOff.</string>
+    <string name="wake_phrase_hint">مثال: يا بايلوت، Hey HandsOff، يا صاحبي…</string>
     <string name="wake_enroll_title">بصمة صوتك (3 تسجيلات)</string>
     <string name="wake_enroll_idle">اضغط بالأسفل وقل عبارة الاستيقاظ بوضوح 3 مرات.</string>
     <string name="wake_record_btn">تسجيل العيّنة %1$d / %2$d</string>
@@ -177,7 +160,7 @@
     <string name="wake_voice_match_title">قفل بصمة الصوت</string>
     <string name="wake_voice_match_sub">يستجيب لبصمة صوتك فقط ويرفض أصوات الآخرين.</string>
     <string name="wake_chime_title">نغمة التنبيه</string>
-    <string name="wake_chime_sub">تشغيل نغمة خفيفة عند استيقاظ AirPilot.</string>
+    <string name="wake_chime_sub">تشغيل نغمة خفيفة عند استيقاظ HandsOff.</string>
     <string name="wake_sensitivity_title">حساسية الالتقاط</string>
     <string name="wake_sensitivity_sub">تحكم في دقة مطابقة الكلمة وبصمة الصوت.</string>
     <string name="wake_sens_strict">دقيق</string>
@@ -195,12 +178,12 @@
     <string name="wake_processing_sample">جاري تحليل بصمة الصوت…</string>
     <string name="wake_negative_btn">درّبه على تجاهل كلامي العادي (%1$d محفوظ)</string>
     <string name="wake_negative_prompt">قل جملة عادية يومية (ليست كلمة الاستيقاظ)…</string>
-    <string name="wake_negative_saved">تم الحفظ! سيتجاهل AirPilot الكلام المشابه (%1$d محفوظ).</string>
+    <string name="wake_negative_saved">تم الحفظ! سيتجاهل HandsOff الكلام المشابه (%1$d محفوظ).</string>
     <string name="wake_channel_name">الاستيقاظ الصوتي أوفلاين</string>
     <string name="wake_notif_title">أستمع لـ «%1$s»</string>
     <string name="wake_notif_body">يعمل أوفلاين 100% · قفل بصمة الصوت نشط</string>
     <string name="wake_pause_action">إيقاف مؤقت</string>
-    <string name="wake_boot_title">استئناف كلمة الاستيقاظ في AirPilot</string>
+    <string name="wake_boot_title">استئناف كلمة الاستيقاظ في HandsOff</string>
     <string name="wake_boot_body">اضغط مرة واحدة لإعادة تفعيل الاستماع الصوتي بعد إعادة تشغيل الهاتف.</string>
 
     <string name="menu_scheduled_tasks">المهام المجدولة</string>
@@ -244,13 +227,13 @@
     <string name="sched_required_fields">أدخل اسم المهمة والأمر المطلوب.</string>
     <string name="sched_created_toast">تمت جدولة «%1$s»</string>
     <string name="sched_started_toast">جاري تشغيل «%1$s»</string>
-    <string name="sched_busy_toast">توجد جلسة AirPilot نشطة حالياً.</string>
+    <string name="sched_busy_toast">توجد جلسة HandsOff نشطة حالياً.</string>
     <string name="sched_delete_btn">حذف</string>
     <string name="sched_channel_name">المهام المجدولة</string>
     <string name="sched_notif_queued_title">بانتظار الفتح: %1$s</string>
     <string name="sched_notif_queued_body">ستعمل تلقائياً عند فتح قفل الهاتف أو اضغط تشغيل الآن.</string>
     <string name="sched_notif_needs_controls_title">تعذّر التشغيل: %1$s</string>
-    <string name="sched_notif_needs_controls_body">فعّل تحكم AirPilot في إمكانية الوصول لتشغيل المهام المجدولة.</string>
+    <string name="sched_notif_needs_controls_body">فعّل تحكم HandsOff في إمكانية الوصول لتشغيل المهام المجدولة.</string>
     <string name="sched_notif_tap_run">اضغط تشغيل الآن لبدء المهمة المجدولة.</string>
     <string name="sched_action_run_now">تشغيل الآن</string>
     <string name="sched_action_snooze">تأجيل 15 د</string>
@@ -286,12 +269,12 @@
     <string name="routines_pick_step">اختر نوع الخطوة</string>
     <string name="routines_required">أدخل اسم الروتين والخطوة الأولى على الأقل.</string>
 
-    <string name="menu_copilot">Screen AirPilot</string>
+    <string name="menu_copilot">Screen HandsOff</string>
     <string name="menu_copilot_sub">شريط صامت · لخّص، ترجم، استخرج، اكتب رد</string>
-    <string name="setting_assist_spotlight">زر المساعد يفتح Screen AirPilot الصامت</string>
-    <string name="copilot_tile_label">Screen AirPilot</string>
+    <string name="setting_assist_spotlight">زر المساعد يفتح Screen HandsOff الصامت</string>
+    <string name="copilot_tile_label">Screen HandsOff</string>
     <string name="copilot_tile_subtitle">شريط الشاشة</string>
-    <string name="copilot_title">Screen AirPilot</string>
+    <string name="copilot_title">Screen HandsOff</string>
     <string name="copilot_speak_cd">قراءة صوتية</string>
     <string name="copilot_stop_speak_cd">إيقاف القراءة</string>
     <string name="copilot_copy_all">نسخ الكل</string>
@@ -317,29 +300,29 @@
     <string name="copilot_follow_up_btn">متابعة كتابة</string>
     <string name="copilot_inserted_toast">تم إدراج الرد</string>
     <string name="copilot_insert_failed">اضغط داخل خانة الكتابة أولاً ثم حاول مجدداً</string>
-    <string name="copilot_insert_no_controls">فعّل تحكم AirPilot لإدراج النص</string>
-    <string name="copilot_protected_app">تطبيق محمي — Screen AirPilot متوقف هنا لحمايتك.</string>
+    <string name="copilot_insert_no_controls">فعّل تحكم HandsOff لإدراج النص</string>
+    <string name="copilot_protected_app">تطبيق محمي — Screen HandsOff متوقف هنا لحمايتك.</string>
     <string name="copilot_no_controls">التحكم متوقف — فعّل إمكانية الوصول لقراءة الشاشة.</string>
     <string name="copilot_enable_btn">تفعيل</string>
     <string name="copilot_no_key">اربط مفتاح ذكاء اصطناعي لتحليل هذه الشاشة.</string>
     <string name="copilot_setup_btn">إعداد</string>
 
     <string name="recorder_card_title">● سجّل بيدك (ورّيني مرة)</string>
-    <string name="recorder_card_sub">نفّذ الخطوات مرة واحدة — AirPilot يعيدها أوفلاين (0 توكن) مع منقذ ذكي تلقائي.</string>
+    <string name="recorder_card_sub">نفّذ الخطوات مرة واحدة — HandsOff يعيدها أوفلاين (0 توكن) مع منقذ ذكي تلقائي.</string>
     <string name="recorder_card_badge">جديد</string>
     <string name="recorder_pill_rec">تسجيل</string>
     <string name="recorder_pill_ready">نفّذ خطواتك…</string>
     <string name="recorder_pill_done">■ تم</string>
     <string name="recorder_undo_cd">تراجع عن آخر خطوة</string>
-    <string name="recorder_needs_controls">فعّل تحكم AirPilot في إمكانية الوصول لبدء التسجيل.</string>
+    <string name="recorder_needs_controls">فعّل تحكم HandsOff في إمكانية الوصول لبدء التسجيل.</string>
     <string name="recorder_started_toast">بدأ التسجيل — اضغط «تم» عند الانتهاء</string>
     <string name="recorder_empty_toast">لم يتم تسجيل أي خطوات.</string>
     <string name="recorder_review_title">حفظ الروتين المسجّل (%1$d خطوات)</string>
     <string name="recorder_review_sub">راجع الخطوات (اضغط × لحذف أي خطوة زائدة). المنقذ الذكي يعمل تلقائياً عند تغيّر الشاشة.</string>
 
-    <string name="copilot_sent_to_live">تم الإرسال لـ AirPilot Live</string>
+    <string name="copilot_sent_to_live">تم الإرسال لـ HandsOff Live</string>
     <string name="routines_ai_title">✨ أنشئ روتين بالذكاء الاصطناعي</string>
-    <string name="routines_ai_sub">اشرح طلبك بكلمات عادية — AirPilot يحوّله لخطة خطوة بخطوة لتختبرها على جهازك قبل الحفظ.</string>
+    <string name="routines_ai_sub">اشرح طلبك بكلمات عادية — HandsOff يحوّله لخطة خطوة بخطوة لتختبرها على جهازك قبل الحفظ.</string>
     <string name="routines_ai_hint">مثال: افتح واتساب واضغط بحث واكتب أحمد…</string>
     <string name="routines_ai_generate">✨ إنشاء الخطة</string>
     <string name="routines_ai_generating">جارٍ بناء خطة التنفيذ…</string>
@@ -360,7 +343,7 @@
     <string name="provider_local_sub">Gemma / GGUF يعمل أوفلاين 100% على جهازك</string>
     <string name="provider_local_soon_toast">النماذج المحلية على الهاتف (Gemma / GGUF) قادمة قريباً في v2.0!</string>
 
-    <string name="notif_listener_label">مساعد إشعارات AirPilot</string>
+    <string name="notif_listener_label">مساعد إشعارات HandsOff</string>
     <string name="sched_tab_time">بالوقت</string>
     <string name="sched_tab_events">بالحدث</string>
     <string name="trig_notif_banner_title">الوصول للإشعارات غير مفعّل</string>
@@ -405,11 +388,22 @@
     <string name="home_zero_key_connect">مفتاح Gemini مجاني (20 ثانية)</string>
     <string name="routines_import_btn">استيراد</string>
     <string name="routines_share_btn">مشاركة</string>
-    <string name="routines_import_title">استيراد وصفة .airpilot</string>
-    <string name="routines_import_hint">الصق رابط airpilot://routine أو كود JSON…</string>
+    <string name="routines_import_title">استيراد وصفة .handsoff</string>
+    <string name="routines_import_hint">الصق رابط handsoff://routine أو كود JSON…</string>
     <string name="routines_import_preview_note">راجع كل الخطوات جيداً قبل حفظ أي روتين مشترك.</string>
-    <string name="routines_import_invalid">تعذّر قراءة الوصفة. الصق رابط airpilot://routine أو JSON صحيحاً.</string>
+    <string name="routines_import_invalid">تعذّر قراءة الوصفة. الصق رابط handsoff://routine أو JSON صحيحاً.</string>
     <string name="routines_imported_toast">تم استيراد «%1$s»</string>
     <string name="copilot_offline_ran">تم التنفيذ أوفلاين (0 توكن)</string>
     <string name="copilot_no_key_offline_hint">لا يوجد مفتاح API بعد — الأوامر الفورية والروتينات تعمل أوفلاين الآن! أضف مفتاح Gemini مجاني لتحليل الشاشة.</string>
+    <!-- HandsOff additions (Arabic) -->
+    <string name="menu_about">حول HandsOff</string>
+    <string name="about_title">حول HandsOff</string>
+    <string name="about_body">HandsOff نسختك الشخصية، مبنية على AirPilot (رخصة Apache 2.0).\n\nمبني على AirPilot: https://github.com/0PeterAdel/airpilot\nحقوق النشر 2026 Peter Adel / مساهمو AirPilot.\n\nلا يوجد في HandsOff أي تحديث إجباري ولا حساب خاص به: أي مفتاح لمزود ذكاء اصطناعي تدخله يبقى مشفراً على هذا الهاتف ولا يُرسل إلا إلى المزود الذي تختاره.</string>
+    <string name="about_open_upstream">فتح مستودع AirPilot</string>
+    <string name="onboarding_perms_body">يحتاج HandsOff أيضاً إلى إذنين عاديين: الميكروفون (حتى تتكلم بالمهام وتستخدم عبارة التنبيه) والإشعارات (حتى تعرض الجلسات والمهام المجدولة الحالة). لن يتم تسجيل أو إرسال أي شيء حتى تبدأ جلسة أو تفعّل عبارة التنبيه.</string>
+    <string name="onboarding_perms_btn">السماح بالميكروفون والإشعارات</string>
+    <string name="turn_off_accessibility_btn">إيقاف HandsOff Controls</string>
+    <string name="turn_off_accessibility_hint">هل هو مفعّل بالفعل؟ استخدم هذا الزر ثم أوقف %1$s في إمكانية الوصول. يتوقف HandsOff فور إيقافه — ويمكنك إعادة تفعيله هنا في أي وقت.</string>
+    <string name="setup_step1_app_info">١. فتح معلومات التطبيق</string>
+    <string name="setup_step2_accessibility">٢. فتح إمكانية الوصول</string>
 </resources>

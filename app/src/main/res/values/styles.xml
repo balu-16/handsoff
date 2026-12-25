@@ -1,5 +1,5 @@
 <resources>
-    <style name="Theme.AirPilot" parent="android:style/Theme.Material.NoActionBar">
+    <style name="Theme.HandsOff" parent="android:style/Theme.Material.NoActionBar">
         <item name="android:windowBackground">@color/bg_primary</item>
         <item name="android:colorAccent">@color/accent_primary</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
@@ -10,7 +10,7 @@
         <item name="android:fontFamily">sans-serif</item>
     </style>
 
-    <style name="Theme.AirPilot.Transparent" parent="android:style/Theme.Material.NoActionBar">
+    <style name="Theme.HandsOff.Transparent" parent="android:style/Theme.Material.NoActionBar">
         <item name="android:windowBackground">@android:color/transparent</item>
         <item name="android:windowIsTranslucent">true</item>
         <item name="android:windowNoTitle">true</item>

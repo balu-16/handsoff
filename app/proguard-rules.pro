@@ -1,15 +1,15 @@
 -keepattributes Signature,InnerClasses,EnclosingMethod
--keep class io.airpilot.android.service.** { *; }
--keep class io.airpilot.android.widget.** { *; }
+-keep class com.balarakesh.handsoff.service.** { *; }
+-keep class com.balarakesh.handsoff.widget.** { *; }
 -dontwarn okio.**
 -dontwarn javax.annotation.**
--keep class androidx.core.content.FileProvider { *; }
+# HandsOff: FileProvider keep removed with the updater.
 -keep class rikka.shizuku.** { *; }
 -keep interface rikka.shizuku.** { *; }
 -keep class * extends android.os.Binder { *; }
 -keep class * implements android.os.IInterface { *; }
--keep class io.airpilot.android.accessibility.IShizukuRebinder** { *; }
--keep class io.airpilot.android.accessibility.ShizukuRebinderUserService {
+-keep class com.balarakesh.handsoff.accessibility.IShizukuRebinder** { *; }
+-keep class com.balarakesh.handsoff.accessibility.ShizukuRebinderUserService {
     <init>();
     <init>(android.content.Context);
     *;

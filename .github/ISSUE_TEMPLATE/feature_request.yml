@@ -29,7 +29,7 @@ body:
     id: proposal
     attributes:
       label: Proposed solution
-      description: How should AirPilot behave? If requesting an AI provider, include a link to its official API documentation and free-tier details.
+      description: How should HandsOff behave? If requesting an AI provider, include a link to its official API documentation and free-tier details.
     validations:
       required: true
 
